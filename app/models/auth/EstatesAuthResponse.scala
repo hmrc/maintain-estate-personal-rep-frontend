@@ -23,8 +23,9 @@ sealed trait EstatesAuthResponse
 object EstatesAuthResponse {
 
   given reads: Reads[EstatesAuthResponse] =
-    __.read[AuthDenied].widen[EstatesAuthResponse] orElse
-      __.read[AuthAgentAllowed].widen[EstatesAuthResponse] orElse
+
+    __.read[AuthAgentAllowed].widen[EstatesAuthResponse] orElse
+      __.read[AuthDenied].widen[EstatesAuthResponse] orElse
       __.read[AuthAllowed].widen[EstatesAuthResponse]
 
 }
