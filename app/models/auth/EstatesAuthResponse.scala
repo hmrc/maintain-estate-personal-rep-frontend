@@ -23,14 +23,13 @@ sealed trait EstatesAuthResponse
 object EstatesAuthResponse {
 
   given reads: Reads[EstatesAuthResponse] =
-
-    __.read[AuthAgentAllowed].widen[EstatesAuthResponse] orElse
-      __.read[AuthDenied].widen[EstatesAuthResponse] orElse
-      __.read[AuthAllowed].widen[EstatesAuthResponse]
+      __.read[AuthAllowed].widen[EstatesAuthResponse] orElse
+      __.read[AuthAgentAllowed].widen[EstatesAuthResponse] orElse
+      __.read[AuthDenied].widen[EstatesAuthResponse]
 
 }
 
-case class AuthAllowed(authorised: Boolean = true) extends EstatesAuthResponse
+case class AuthAllowed(authorised: Boolean) extends EstatesAuthResponse
 
 case object AuthAllowed {
   given format: Format[AuthAllowed] = Json.format[AuthAllowed]

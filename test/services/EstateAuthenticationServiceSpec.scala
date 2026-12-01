@@ -112,7 +112,7 @@ class EstateAuthenticationServiceSpec extends SpecBase with MockitoSugar with Sc
 
           val mockConnector = mock[EstatesAuthConnector]
           when(mockConnector.authorisedForUtr(any[String])(using any[HeaderCarrier], any[ExecutionContext]))
-            .thenReturn(Future.successful(AuthAllowed()))
+            .thenReturn(Future.successful(AuthAllowed(true)))
 
           val service = new EstateAuthenticationServiceImpl(mockConnector)
 
