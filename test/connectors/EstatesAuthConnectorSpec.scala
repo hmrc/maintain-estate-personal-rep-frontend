@@ -39,7 +39,6 @@ class EstatesAuthConnectorSpec extends AsyncFreeSpec with Matchers with WireMock
   private def responseFromJson(json: JsValue) =
     aResponse().withStatus(Status.OK).withBody(json.toString())
 
-
   private def allowedResponse      = responseFromJson(Json.obj("authorised" -> true))
   private def allowedAgentResponse = responseFromJson(Json.obj("arn" -> "SomeArn"))
 
