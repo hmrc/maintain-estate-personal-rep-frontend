@@ -16,9 +16,9 @@
 
 package navigation
 
-import controllers.business.{routes => rts}
-import controllers.business.add.{routes => addRts}
-import controllers.business.amend.{routes => amendRts}
+import controllers.business.routes as rts
+import controllers.business.add.routes as addRts
+import controllers.business.amend.routes as amendRts
 import javax.inject.Inject
 import models.{CheckMode, Mode, NormalMode, UserAnswers}
 import pages.Page

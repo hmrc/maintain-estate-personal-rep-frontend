@@ -17,7 +17,7 @@
 package controllers.individual.add
 
 import base.SpecBase
-import controllers.individual.add.{routes => addRts}
+import controllers.individual.add.routes as addRts
 import controllers.routes.*
 import forms.PassportOrIdCardFormProvider
 import models.{Name, PassportOrIdCard, UserAnswers}

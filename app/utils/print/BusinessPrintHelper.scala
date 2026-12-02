@@ -17,8 +17,8 @@
 package utils.print
 
 import com.google.inject.Inject
-import controllers.business.{routes => rts}
-import controllers.business.add.{routes => addRts}
+import controllers.business.routes as rts
+import controllers.business.add.routes as addRts
 import models.{CheckMode, NormalMode, UserAnswers}
 import pages.IndividualOrBusinessPage
 import pages.business.*

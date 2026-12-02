@@ -20,7 +20,7 @@ import java.time.LocalDate
 
 import base.SpecBase
 import config.annotations.Individual
-import controllers.individual.add.{routes => addRts}
+import controllers.individual.add.routes as addRts
 import forms.IdCardDetailsFormProvider
 import models.{IdCard, Name}
 import navigation.Navigator
