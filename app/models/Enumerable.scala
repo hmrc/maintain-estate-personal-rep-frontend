@@ -45,7 +45,7 @@ object Enumerable {
           JsError("error.invalid")
       }
 
-    given [A: Enumerable]: Writes[A] =
+    given [A]: Writes[A] =
       Writes(value => JsString(value.toString))
 
   }

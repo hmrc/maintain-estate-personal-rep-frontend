@@ -56,7 +56,7 @@ trait SpecBase
 
   def fakeRequest = FakeRequest("", "")
 
-  implicit def messages: Messages = messagesApi.preferred(fakeRequest)
+  given messages: Messages = messagesApi.preferred(fakeRequest)
 
   private def applicationBuilderInterface(
     userAnswers: Option[UserAnswers],
