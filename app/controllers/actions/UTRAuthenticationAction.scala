@@ -26,14 +26,14 @@ import uk.gov.hmrc.play.http.HeaderCarrierConverter
 import scala.concurrent.{ExecutionContext, Future}
 
 class UTRAuthenticationActionImpl @Inject() (val parser: BodyParsers.Default, service: EstateAuthenticationService)(
-  implicit override val executionContext: ExecutionContext
+  using val executionContext: ExecutionContext
 ) extends UTRAuthenticationAction {
 
   override def refine[A](request: DataRequest[A]): Future[Either[Result, DataRequest[A]]] = {
 
-    implicit val hc: HeaderCarrier = HeaderCarrierConverter.fromRequestAndSession(request, request.session)
+    given hc: HeaderCarrier = HeaderCarrierConverter.fromRequestAndSession(request, request.session)
 
-    service.authenticateForUtr(request.userAnswers.utr)(request, hc)
+    service.authenticateForUtr(request.userAnswers.utr)(using request, hc)
   }
 
 }

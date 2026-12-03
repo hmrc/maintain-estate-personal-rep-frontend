@@ -19,15 +19,15 @@ package utils.print
 import java.time.LocalDate
 
 import base.SpecBase
-import controllers.individual.add.{routes => addRts}
-import controllers.individual.amend.{routes => amendRts}
-import controllers.individual.{routes => rts}
+import controllers.individual.add.routes as addRts
+import controllers.individual.amend.routes as amendRts
+import controllers.individual.routes as rts
 import models.IndividualOrBusiness.Individual
 import models.{
   CheckMode, CombinedPassportOrIdCard, IdCard, Name, NonUkAddress, NormalMode, Passport, PassportOrIdCard, UkAddress
 }
 import pages.IndividualOrBusinessPage
-import pages.individual._
+import pages.individual.*
 import pages.individual.add.{IdCardDetailsPage, PassportDetailsPage, PassportOrIdCardPage, StartDatePage}
 import pages.individual.amend.PassportOrIdCardDetailsPage
 import play.twirl.api.Html

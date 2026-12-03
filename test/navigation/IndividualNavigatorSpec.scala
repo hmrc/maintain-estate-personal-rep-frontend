@@ -18,11 +18,11 @@ package navigation
 
 import base.SpecBase
 import models.{CheckMode, NormalMode, PassportOrIdCard}
-import controllers.individual.{routes => rts}
-import controllers.individual.add.{routes => addRts}
-import controllers.individual.amend.{routes => amendRts}
+import controllers.individual.routes as rts
+import controllers.individual.add.routes as addRts
+import controllers.individual.amend.routes as amendRts
 import org.scalatestplus.scalacheck.ScalaCheckPropertyChecks
-import pages.individual._
+import pages.individual.*
 import pages.individual.add.{IdCardDetailsPage, PassportDetailsPage, PassportOrIdCardPage, StartDatePage}
 import pages.individual.amend.PassportOrIdCardDetailsPage
 

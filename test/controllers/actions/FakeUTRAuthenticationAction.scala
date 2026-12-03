@@ -26,7 +26,7 @@ class FakeUTRAuthenticationAction(utr: String) extends UTRAuthenticationAction {
   override def refine[A](request: DataRequest[A]): Future[Either[Result, DataRequest[A]]] =
     Future.successful(Right(request))
 
-  implicit override protected val executionContext: ExecutionContext =
+  given executionContext: ExecutionContext =
     scala.concurrent.ExecutionContext.Implicits.global
 
 }
