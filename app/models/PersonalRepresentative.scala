@@ -26,8 +26,6 @@ case class PersonalRepresentative(
 
 object PersonalRepresentative {
 
-  given businessPersonalRepFormat: OFormat[BusinessPersonalRep]     = Json.format[BusinessPersonalRep]
-  given individualPersonalRepFormat: OFormat[IndividualPersonalRep] = Json.format[IndividualPersonalRep]
-
   given personalRepFormats: OFormat[PersonalRepresentative] = Json.format[PersonalRepresentative]
+
 }
